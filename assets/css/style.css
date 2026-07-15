@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+nav {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    padding: 16px 45px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    color: white;
+    margin-right: auto;
+    letter-spacing: 0.5px;
+}
+
+nav a {
+    color: #e0e7ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 0;
+}
+
+.card {
+    background: rgba(255,255,255,0.92);
+    padding: 28px;
+    border-radius: 16px;
+    margin: 22px 0;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(226,232,240,0.9);
+}
+
+.card h1, .card h2 {
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+.card p {
+    line-height: 1.6;
+    margin: 7px 0;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 8px 0 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #f8fafc;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+    background: white;
+}
+
+label {
+    font-weight: 600;
+    color: #334155;
+}
+
+button, .btn {
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    text-decoration: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: 600;
+    margin: 4px 3px;
+    transition: 0.25s;
+}
+
+button:hover, .btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(37,99,235,0.25);
+}
+
+.btn-danger {
+    background: #dc2626;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+.btn-success {
+    background: #16a34a;
+}
+
+.btn-success:hover {
+    background: #15803d;
+}
+
+.error {
+    color: #b91c1c;
+    background: #fee2e2;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.success {
+    color: #166534;
+    background: #dcfce7;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(15,23,42,0.06);
+}
+
+table th, table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+table th {
+    background: #0f172a;
+    color: white;
+}
+
+table tr:hover {
+    background: #f1f5f9;
+}
+
+footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px;
+    }
+
+    nav h2 {
+        margin-right: 0;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    table {
+        font-size: 13px;
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 30px;
+}
+
+.hero h1 {
+    font-size: 46px;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #475569;
+    max-width: 780px;
+    margin: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 22px rgba(37,99,235,0.25);
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.stat-card h1 {
+    font-size: 36px;
+    color: white;
+}
+
+.auth-box {
+    max-width: 520px;
+    margin: 40px auto;
+}
+
+.service-card {
+    transition: 0.25s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.badge {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 6px 0;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.search-box input {
+    margin: 0;
+}
+
+.search-box button {
+    margin: 0;
+}
